@@ -1,0 +1,30 @@
+The app is [available to download](https://httpschecker.net/guides/https-checker) for Mac OSX 10.9+, Windows 7+ 64bit, & Linux Ubuntu 64bit (tested on 16.04+).  
+*If you find any issues during installation please report them to us and we will respond as soon as we can to help*.
+
+The button on the guide page should auto detect your platform and offer the relevant download link, but we also offer further install options and previous releases here:
+https://github.com/HTTPSChecker/releases/releases
+
+## Install steps
+
+First you'll want to download the app for your platform.
+
+### Windows:
+
+On click of the installer a small blue popup should appear saying the app is installing. Once complete the app should auto open ready to use. It will now also be available via the programs menu, under Ecommerce.co.uk > HTTPS Checker.
+
+A common error message you may see on Windows at this point is Smart Screen saying it's prevented a program it does not know from running. This can happen when we release a new version before many others have installed it. We can assure you though, if you download the app directly from us (not from any 3rd party sites like download.com etc) then the app is completely secure. 
+
+One other message you may see may be the installer failed to install, which may happen is if you try to run the installer when the app is already installed. 
+If you already have the app installed, updates will usually download automatically in the background and install for you and alert you before and after doing this. 
+
+### Mac:
+
+### Linux:
+
+## Updates?
+When the app is opened updates will auto download in the background and alert you before downloading and after finished installing.
+
+### Removing the app
+For Windows, you can remove the app through the Add/Remove programs menu.
+You could also opt to remove the %APPData%\httpschecker folder to remove all previous settings too.
+
