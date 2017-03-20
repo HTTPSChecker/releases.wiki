@@ -4,8 +4,8 @@ This wiki will cover both the desktop app & the online reporter:
 
 ## HTTPS Checker Desktop
 * Installation
-* Advanced Options
-* Usage Examples
+* Advanced options
+* Usage examples
 * FAQ
 
 ## HTTPS Reporter Online
@@ -14,7 +14,7 @@ This wiki will cover both the desktop app & the online reporter:
 * Adding a site
 * Installing the CSP header
 * Managing a site and limits in requests stored
-* Usage Examples
+* Usage examples
 * FAQ
 
 Any further questions can be submitted to us here as [Issues](https://github.com/HTTPSChecker/releases/issues)
