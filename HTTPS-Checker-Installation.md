@@ -25,14 +25,17 @@ Once installed you can open the app from the Applications folder.
 
 ### Linux:
 
-On open of the .deb file the Ubuntu software center will ask to install or upgrade to the latest release.
+On open of the .deb file the Ubuntu software centre will ask to install or upgrade to the latest release.
 
 ## Updates?
 When the app is opened updates will auto download in the background and alert you before downloading and after finished installing.
 
-*Side not for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install startthe update process.*
+*Side not for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install start the update process.*
 
 ### Removing the app:
 For Windows, you can remove the app through the Add/Remove programs menu.
 You could also opt to remove the %APPData%\httpschecker folder to remove all previous settings too.
 
+For Mac, go to the Finder in OS X if you haven't done so already. Navigate to /Applications folder and select the app you want to uninstall. Either drag the application icon to the Trash, or right-click and select “Move to Trash” Right-click on the Trash can and select “Empty Trash”
+
+For Linux, you can run: `sudo apt-get remove httpschecker`
