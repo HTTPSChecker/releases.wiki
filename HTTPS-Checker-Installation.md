@@ -30,7 +30,7 @@ On open of the .deb file the Ubuntu software centre will ask to install or upgra
 ## Updates?
 When the app is opened updates will auto download in the background and alert you before downloading and after finished installing.
 
-*Side not for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install start the update process.*
+*Side note for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install start the update process.*
 
 ### Removing the app:
 For Windows, you can remove the app through the Add/Remove programs menu.
