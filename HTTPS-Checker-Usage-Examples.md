@@ -1,5 +1,5 @@
 
-With any of these examples the report will show all [mixed content issues](./What-Is-Mixed-Content) found. With these you will then need to trakc them down and [fix them](./Fixing-Mixed-Content).
+With any of these examples the report will show all [mixed content issues](./What-Is-Mixed-Content) found. With these you will then need to track them down and [fix them](./Fixing-Mixed-Content).
 
 ## Crawling a site that blocks robots crawling it
 *E.g. a development / staging version of a site.*
