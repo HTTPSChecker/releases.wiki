@@ -3,7 +3,7 @@
 This wiki will cover both the desktop app & the online reporter:
 
 ## HTTPS Checker Desktop
-* Installation
+* [Installation](./HTTPS-Checker-Installation)
 * Advanced options
 * Usage examples
 * FAQ
