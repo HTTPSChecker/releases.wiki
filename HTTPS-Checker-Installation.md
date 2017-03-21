@@ -32,7 +32,7 @@ When the app is opened updates will auto download in the background and alert yo
 
 *Side not for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install startthe update process.*
 
-### Removing the app
+### Removing the app:
 For Windows, you can remove the app through the Add/Remove programs menu.
 You could also opt to remove the %APPData%\httpschecker folder to remove all previous settings too.
 

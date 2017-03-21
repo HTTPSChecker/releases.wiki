@@ -4,9 +4,9 @@ This wiki will cover both the desktop app & the online reporter:
 
 ## HTTPS Checker Desktop
 * [Installation](./HTTPS-Checker-Installation)
-* Advanced options
-* Usage examples
-* FAQ
+* [Advanced options](./HTTPS-Checker-Advanced-Options)
+* [Usage examples](./HTTPS-Checker-Usage-Examples)
+* [Guide & FAQ](https://httpschecker.net/guides/https-checker)
 
 ## HTTPS Reporter Online
 * Prerequisites
@@ -15,4 +15,4 @@ This wiki will cover both the desktop app & the online reporter:
 * Installing the CSP header
 * Managing a site and limits in requests stored
 * Usage examples
-* FAQ
+* [Guide & FAQ](https://httpschecker.net/guides/https-reporter)
