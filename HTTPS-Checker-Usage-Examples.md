@@ -1,4 +1,6 @@
 
+With any of these examples the report will show all [mixed content issues](./What-Is-Mixed-Content) found. With these you will then need to trakc them down and [fix them](./Fixing-Mixed-Content).
+
 ## Crawling a site that blocks robots crawling it
 *E.g. a development / staging version of a site.*
 
@@ -20,6 +22,7 @@
 2. Open the advanced options menu.
 3. Select "Session" and this page will guide you through the process.
 4. The basic flow for this is to login as a user on your site, grab the cookies the site uses to identify them, and then paste these cookies back into the app. If you have any problems setting this up, please [contact us here](https://httpschecker.net/#contact).
+5. Click Run to begin.
 
 - As an aside note, an alternative solution that works well for these logged in areas is to use our [HTTPS Reporter](https://httpschecker.net/guides/https-reporter) tool which receives reports automaticaly as users browser sites.
 

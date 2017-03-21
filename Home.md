@@ -2,6 +2,10 @@
 
 This wiki will cover both the desktop app & the online reporter:
 
+## General Topics
+* [What is mixed content](./What-Is-Mixed-Content)
+* [Fixing mixed content](./Fixing-Mixed-Content)
+
 ## HTTPS Checker Desktop
 * [Installation](./HTTPS-Checker-Installation)
 * [Advanced options](./HTTPS-Checker-Advanced-Options)
@@ -13,5 +17,4 @@ This wiki will cover both the desktop app & the online reporter:
 * [Adding a site](./HTTPS-Reporter-Adding-A-Site)
 * [Installing the CSP header](./HTTPS-Reporter-Installing-CSP-Header)
 * [Managing a site](./HTTPS-Reporter-Management)
-* [Usage examples](./HTTPS-Reporter-Usage-Examples)
 * [Guide & FAQ](https://httpschecker.net/guides/https-reporter)
