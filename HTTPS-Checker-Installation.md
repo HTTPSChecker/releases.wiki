@@ -6,11 +6,11 @@ https://github.com/HTTPSChecker/releases/releases
 
 ## Install steps
 
-First you'll want to download the app for your platform.
+First you'll want to download the app for your platform, see links above.
 
 ### Windows:
 
-On click of the installer a small blue popup should appear saying the app is installing. Once complete the app should auto open ready to use. It will now also be available via the programs menu, under Ecommerce.co.uk > HTTPS Checker.
+On click of the .exe installer a small blue popup should appear saying the app is installing. Once complete the app should auto open ready to use. It will now also be available via the programs menu, under Ecommerce.co.uk > HTTPS Checker.
 
 A common error message you may see on Windows at this point is Smart Screen saying it's prevented a program it does not know from running. This can happen when we release a new version before many others have installed it. We can assure you though, if you download the app directly from us (not from any 3rd party sites like download.com etc) then the app is completely secure. 
 
@@ -19,10 +19,18 @@ If you already have the app installed, updates will usually download automatical
 
 ### Mac:
 
+On open of the .dmg file you can drag the HTTPS Checker lock icon from the left hand side over to the Applications folder icon on the right. That's it & you can unmount the dmg. 
+
+Once installed you can open the app from the Applications folder.
+
 ### Linux:
+
+On open of the .deb file the Ubuntu software center will ask to install or upgrade to the latest release.
 
 ## Updates?
 When the app is opened updates will auto download in the background and alert you before downloading and after finished installing.
+
+*Side not for linux, we will automatically find the latest download for you, but the download file will open in your browser where it'll download and you will need to click to install startthe update process.*
 
 ### Removing the app
 For Windows, you can remove the app through the Add/Remove programs menu.
